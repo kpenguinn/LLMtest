@@ -1,0 +1,20 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large/generated ML artifacts
+data/
+datasets/
+checkpoints/
+runs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.h5
+*.gguf
+
+# Optional vendored reference repos
+vendor/
